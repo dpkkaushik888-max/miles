@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh -i /Users/deepakkaushik/Documents/git/mygit/Assignments/miles/devops-miles/devops-miles-ssh-key -o StrictHostKeyChecking=no root@178.104.26.115 uname -a)"
+    ]
+  }
+}
